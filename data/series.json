@@ -300,7 +300,7 @@
   "url": "https://www.westmetall.com/en/markdaten.php?action=averages&field=LME_Cu_cash"
  },
  "comp_chedraui_wk": {
-  "asOf": "2026-11-20",
+  "asOf": "2026-11-27",
   "cur": "MXN",
   "group": "walmart",
   "kind": "stock",
@@ -911,6 +911,10 @@
    {
     "d": "2026-11-16",
     "v": 114.01
+   },
+   {
+    "d": "2026-11-23",
+    "v": 113.17
    }
   ],
   "short": "Chedraui",
@@ -919,7 +923,7 @@
   "url": "https://finance.yahoo.com/quote/CHDRAUIB.MX/history/"
  },
  "comp_lacomer_wk": {
-  "asOf": "2026-11-20",
+  "asOf": "2026-11-27",
   "cur": "MXN",
   "group": "walmart",
   "kind": "stock",
@@ -1530,6 +1534,10 @@
    {
     "d": "2026-11-16",
     "v": 29.25
+   },
+   {
+    "d": "2026-11-23",
+    "v": 30.45
    }
   ],
   "short": "La Comer",
@@ -1538,7 +1546,7 @@
   "url": "https://finance.yahoo.com/quote/LACOMERUBC.MX/history/"
  },
  "comp_soriana_wk": {
-  "asOf": "2026-11-19",
+  "asOf": "2026-11-27",
   "cur": "MXN",
   "group": "walmart",
   "kind": "stock",
@@ -1781,6 +1789,10 @@
    {
     "d": "2026-11-16",
     "v": 29.09
+   },
+   {
+    "d": "2026-11-23",
+    "v": 31.99
    }
   ],
   "short": "Soriana",
@@ -1789,7 +1801,7 @@
   "url": "https://finance.yahoo.com/quote/SORIANAB.MX/history/"
  },
  "comp_tresb_wk": {
-  "asOf": "2026-11-20",
+  "asOf": "2026-11-27",
   "cur": "USD",
   "group": "walmart",
   "kind": "stock",
@@ -2380,6 +2392,10 @@
    {
     "d": "2026-11-16",
     "v": 64.89
+   },
+   {
+    "d": "2026-11-23",
+    "v": 67.3
    }
   ],
   "short": "Tiendas 3B",
@@ -2604,12 +2620,12 @@
   "url": "https://dolardof.com/"
  },
  "fx_wk": {
-  "asOf": "2026-11-20",
+  "asOf": "2026-11-27",
   "cur": "ratio",
   "group": "walmart",
   "kind": "fx",
   "name": "Dólar (MXN por USD), cierre semanal",
-  "note": "d = lunes de la semana; v = cierre de esa semana; la semana en curso usa el último cierre. Se usa para pasar a pesos la acción de Tiendas 3B (NYSE, USD). Último cierre semanal (20 nov 2026, 19.1437) cerca del FIX del 19 nov (19.0270); el lunes 23 temprano cotizaba en 19.23.",
+  "note": "d = lunes de la semana; v = cierre de esa semana; la semana en curso usa el último cierre. Se usa para pasar a pesos la acción de Tiendas 3B (NYSE, USD). Último cierre semanal (27 nov 2026, 19.6398) cerca del FIX del 26 nov (19.7203); el lunes 30 temprano cotizaba en 19.70.",
   "order": 6,
   "points": [
    {
@@ -3199,6 +3215,10 @@
    {
     "d": "2026-11-16",
     "v": 19.1437
+   },
+   {
+    "d": "2026-11-23",
+    "v": 19.6398
    }
   ],
   "short": "USD/MXN semanal",
@@ -7181,6 +7201,26 @@
    {
     "d": "2026-11-20",
     "v": 54.42
+   },
+   {
+    "d": "2026-11-23",
+    "v": 54.74
+   },
+   {
+    "d": "2026-11-24",
+    "v": 53.53
+   },
+   {
+    "d": "2026-11-25",
+    "v": 53.91
+   },
+   {
+    "d": "2026-11-26",
+    "v": 53.79
+   },
+   {
+    "d": "2026-11-27",
+    "v": 53.31
    }
   ],
   "short": "WALMEX",
@@ -8271,6 +8311,10 @@
    {
     "d": "2026-11-16",
     "v": 54.42
+   },
+   {
+    "d": "2026-11-23",
+    "v": 53.31
    }
   ],
   "short": "WALMEX",
