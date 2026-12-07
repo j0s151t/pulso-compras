@@ -142,6 +142,10 @@
    {
     "m": "2026-10",
     "v": 3061.11
+   },
+   {
+    "m": "2026-11",
+    "v": 3106.79
    }
   ],
   "short": "Aluminio LME",
@@ -292,6 +296,10 @@
    {
     "m": "2026-10",
     "v": 14532.48
+   },
+   {
+    "m": "2026-11",
+    "v": 13165.88
    }
   ],
   "short": "Cobre LME",
@@ -300,7 +308,7 @@
   "url": "https://www.westmetall.com/en/markdaten.php?action=averages&field=LME_Cu_cash"
  },
  "comp_chedraui_wk": {
-  "asOf": "2026-11-27",
+  "asOf": "2026-12-04",
   "cur": "MXN",
   "group": "walmart",
   "kind": "stock",
@@ -915,6 +923,10 @@
    {
     "d": "2026-11-23",
     "v": 113.17
+   },
+   {
+    "d": "2026-11-30",
+    "v": 119.48
    }
   ],
   "short": "Chedraui",
@@ -923,7 +935,7 @@
   "url": "https://finance.yahoo.com/quote/CHDRAUIB.MX/history/"
  },
  "comp_lacomer_wk": {
-  "asOf": "2026-11-27",
+  "asOf": "2026-12-04",
   "cur": "MXN",
   "group": "walmart",
   "kind": "stock",
@@ -1538,6 +1550,10 @@
    {
     "d": "2026-11-23",
     "v": 30.45
+   },
+   {
+    "d": "2026-11-30",
+    "v": 30.41
    }
   ],
   "short": "La Comer",
@@ -1546,7 +1562,7 @@
   "url": "https://finance.yahoo.com/quote/LACOMERUBC.MX/history/"
  },
  "comp_soriana_wk": {
-  "asOf": "2026-11-27",
+  "asOf": "2026-12-04",
   "cur": "MXN",
   "group": "walmart",
   "kind": "stock",
@@ -1793,6 +1809,10 @@
    {
     "d": "2026-11-23",
     "v": 31.99
+   },
+   {
+    "d": "2026-11-30",
+    "v": 31.75
    }
   ],
   "short": "Soriana",
@@ -1801,7 +1821,7 @@
   "url": "https://finance.yahoo.com/quote/SORIANAB.MX/history/"
  },
  "comp_tresb_wk": {
-  "asOf": "2026-11-27",
+  "asOf": "2026-12-04",
   "cur": "USD",
   "group": "walmart",
   "kind": "stock",
@@ -2396,6 +2416,10 @@
    {
     "d": "2026-11-23",
     "v": 67.3
+   },
+   {
+    "d": "2026-11-30",
+    "v": 67.35
    }
   ],
   "short": "Tiendas 3B",
@@ -2612,6 +2636,10 @@
    {
     "m": "2026-10",
     "v": 18.7962
+   },
+   {
+    "m": "2026-11",
+    "v": 19.7268
    }
   ],
   "short": "Dólar FIX",
@@ -2620,12 +2648,12 @@
   "url": "https://dolardof.com/"
  },
  "fx_wk": {
-  "asOf": "2026-11-27",
+  "asOf": "2026-12-04",
   "cur": "ratio",
   "group": "walmart",
   "kind": "fx",
   "name": "Dólar (MXN por USD), cierre semanal",
-  "note": "d = lunes de la semana; v = cierre de esa semana; la semana en curso usa el último cierre. Se usa para pasar a pesos la acción de Tiendas 3B (NYSE, USD). Último cierre semanal (27 nov 2026, 19.6398) cerca del FIX del 26 nov (19.7203); el lunes 30 temprano cotizaba en 19.70.",
+  "note": "d = lunes de la semana; v = cierre de esa semana; la semana en curso usa el último cierre. Se usa para pasar a pesos la acción de Tiendas 3B (NYSE, USD). Último cierre semanal (4 dic 2026, 19.7519) cerca del FIX del 3 dic (19.6772); el lunes 7 temprano cotizaba en 19.79.",
   "order": 6,
   "points": [
    {
@@ -3219,6 +3247,10 @@
    {
     "d": "2026-11-23",
     "v": 19.6398
+   },
+   {
+    "d": "2026-11-30",
+    "v": 19.7519
    }
   ],
   "short": "USD/MXN semanal",
@@ -7221,6 +7253,26 @@
    {
     "d": "2026-11-27",
     "v": 53.31
+   },
+   {
+    "d": "2026-11-30",
+    "v": 53.59
+   },
+   {
+    "d": "2026-12-01",
+    "v": 53.43
+   },
+   {
+    "d": "2026-12-02",
+    "v": 54.02
+   },
+   {
+    "d": "2026-12-03",
+    "v": 53.25
+   },
+   {
+    "d": "2026-12-04",
+    "v": 53.42
    }
   ],
   "short": "WALMEX",
@@ -8315,6 +8367,10 @@
    {
     "d": "2026-11-23",
     "v": 53.31
+   },
+   {
+    "d": "2026-11-30",
+    "v": 53.42
    }
   ],
   "short": "WALMEX",
